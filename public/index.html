@@ -170,32 +170,9 @@
           rows="6"
           cols="30"
         ></textarea>
-        <small class="validation">Bio must be at least 20 characters.</small>
+        <small class="validation">Mythicat description must be at least 20 characters.</small>
       </fieldset>
 
-      <fieldset>
-        <label for="playfulness">Playfulness</label>
-        <small>Chill or chaotic?</small>
-        <input
-          type="range"
-          min="0"
-          max="10"
-          name="playfulness"
-          id="playfulness"
-        />
-      </fieldset>
-
-      <fieldset>
-        <label for="appetite">Appetite</label>
-        <small>Is this a hungry Cat?</small>
-        <input
-          type="range"
-          min="0"
-          max="10"
-          name="appetite"
-          id="appetite"
-        />
-      </fieldset>
 
       <fieldset>
         <legend>Food</legend>
@@ -241,17 +218,17 @@
         </label>
       </fieldset>
 
+
       <fieldset>
-        <label for="microchip">Microchip Number</label>
-        <small>It's usually nine digits</small>
+        <label for="wingspan">Wingspan</label>
+        <small>Assume meters (m) for units</small>
         <input
-          required
           type="number"
-          name="microchip"
-          step="1"
+          name="wingspan"
+          step="0.01"
           max="999999999"
-          id="microchip"
-          placeholder="e.g. 123456789"
+          id="wingspan"
+          placeholder="e.g. 4.5"
         />
       </fieldset>
 

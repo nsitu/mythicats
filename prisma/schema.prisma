@@ -17,14 +17,12 @@ model cats {
   fosterDate     DateTime? @db.Date
   fosterDuration Int?
   location       String?
-  name           String?
+  name           String
   neutered       Boolean?
   sex            String?
   primaryColor   String?
   secondaryColor String?
-  playfulness    Int?
-  appetite       Int?
-  microchip      Int?
   isAdopted      Boolean?
   food           String?
+  wingspan       Float?
 }
